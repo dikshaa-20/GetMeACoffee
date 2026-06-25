@@ -1,25 +1,32 @@
 import Image from "next/image";
-
+import Link from "next/link";
 export default function Home() {
   return (
 
     <>
       <div className="flex gap-4  flex-col justify-center items-center text-white h-[44vh]">
-        <div className="font-bold flex gap-2  text-4xl justify-center items-center">Buy Me A Chai <span><img src="/tea.gif" width={60} alt="" /></span></div>
+        <div className="font-bold flex gap-2  text-4xl justify-center items-center">Buy Me A Chai <span><img src="/tea.gif" className="invertimg" width={60} alt="" /></span></div>
         <p className="text-center">
           A crowdfunding platform for creators. Get funded by your fans and followers. Start Now!
         </p>
         <div className="flex gap-5 ">
-          <button class="relative rounded-md inline-flex items-center justify-center p-0.5 overflow-hidden text-sm font-medium text-heading rounded-base group bg-gradient-to-br from-purple-600 to-blue-500 group-hover:from-purple-600 group-hover:to-blue-500 hover:text-white dark:text-white focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800">
+          <Link href={"/login"}>
+ <button class="relative rounded-md inline-flex items-center justify-center p-0.5 overflow-hidden text-sm font-medium text-heading rounded-base group bg-gradient-to-br from-purple-600 to-blue-500 group-hover:from-purple-600 group-hover:to-blue-500 hover:text-white dark:text-white focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800">
             <span class=" relative px-4 py-2.5 transition-all ease-in duration-75 bg-neutral-primary-soft rounded-base group-hover:bg-transparent group-hover:dark:bg-transparent leading-5">
               Start From Here
             </span>
           </button>
+          </Link>
+         
+
+         <Link href={"/about"}>
           <button class="relative rounded-md inline-flex items-center justify-center p-0.5 overflow-hidden text-sm font-medium text-heading rounded-base group bg-gradient-to-br from-purple-600 to-blue-500 group-hover:from-purple-600 group-hover:to-blue-500 hover:text-white dark:text-white focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800">
             <span class=" relative px-4 py-2.5 transition-all ease-in duration-75 bg-neutral-primary-soft rounded-base group-hover:bg-transparent group-hover:dark:bg-transparent leading-5">
               Read More
             </span>
           </button>
+         </Link>
+         
         </div>
       </div>
       <div className="bg-white h-0.5 opacity-10">

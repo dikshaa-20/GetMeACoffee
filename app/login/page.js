@@ -1,17 +1,22 @@
 "use client"
-import React from 'react'
+import React , { useEffect } from 'react'
 import { useSession,signIn,signOut } from 'next-auth/react'
 import { useRouter } from 'next/navigation'
+
 const Login = () => {
     const {data:session}=useSession()
 
-    if(session){
-       const router=useRouter()
-     router.push('/dashboard')
-    }
+   const router = useRouter()
+
+useEffect(() => {
+  document.title="Login - Get me a chai"
+  if (session) {
+    router.push('/dashboard')
+  }
+}, [session, router])
   return (
     <div className=' text-white py-14 container mx-auto '>
-      <h1 className='font-bold text-center text-2xl'>Login/Signup to get your fans support you</h1>
+      <h1 className='font-bold text-center text-2xl'>Login/Signup to get started</h1>
      <div className="flex flex-col gap-2 min-h-screen items-center  p-10">
 
 
@@ -149,3 +154,4 @@ const Login = () => {
 }
 
 export default Login
+
