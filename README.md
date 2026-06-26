@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+#  Get Me A Chai
 
-## Getting Started
+Get Me A Chai is a creator support platform where users can support their favorite creators by making small contributions. It provides a simple and user-friendly interface for connecting supporters with creators.
 
-First, run the development server:
+## Features
+
+*  Support creators with contributions
+*  User authentication
+*  Secure payment integration
+*  Personalized support messages
+*  Responsive design
+
+## Built With
+
+* Next.js
+* React.js
+* Tailwind CSS
+* MongoDB
+* NextAuth.js
+* Razorpay
+
+## Installation
 
 ```bash
+git clone https://github.com/dikshaa-20/Get-Me-A-Chai.git
+cd Get-Me-A-Chai
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+```text
+Get-Me-A-Chai/
+│── app/
+│── components/
+│── models/
+│── public/
+│── lib/
+│── package.json
+└── README.md
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Author
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Dikshaa**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
