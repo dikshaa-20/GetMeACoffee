@@ -1,6 +1,6 @@
-#  Get Me A Chai
+#  Get Me A Coffee
 
-Get Me A Chai is a creator support platform where users can support their favorite creators by making small contributions. It provides a simple and user-friendly interface for connecting supporters with creators.
+Get Me A Coffee is a creator support platform where users can support their favorite creators by making small contributions. It provides a simple and user-friendly interface for connecting supporters with creators.
 
 ## Features
 
